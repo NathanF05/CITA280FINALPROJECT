@@ -78,7 +78,7 @@ public class DialogueManager : MonoBehaviour
     {
         if (!allowKeyboardAdvance || !IsDialogueOpen) return;
 
-        if (Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
+        if (Input.GetButtonDown("Jump") || Input.GetButtonDown("Submit") || Input.GetButtonDown("Cancel"))
         {
             DisplayNextLine();
         }
