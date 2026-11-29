@@ -154,7 +154,7 @@ MonoBehaviour:
   ingredientKind: 1
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 0
   dragSortingOrderBoost: 20
 --- !u!212 &4222106
@@ -382,7 +382,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &76975202
@@ -530,7 +530,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &80465035
@@ -678,7 +678,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &143421005
@@ -1008,7 +1008,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &288505336
@@ -1156,7 +1156,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &304884308
@@ -1304,7 +1304,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &438305852
@@ -1810,7 +1810,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &655779730
@@ -1958,7 +1958,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &716872164
@@ -2570,7 +2570,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &1203115927
@@ -2718,7 +2718,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &1284262522
@@ -2972,7 +2972,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &1411098524
@@ -3211,7 +3211,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &1472655581
@@ -3359,7 +3359,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &1599218945
@@ -3507,7 +3507,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &1602482683
@@ -3730,7 +3730,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &1780037300
@@ -3878,7 +3878,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &1784080064
@@ -4117,7 +4117,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &1834857046
@@ -4265,7 +4265,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &1862490623
@@ -4413,7 +4413,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &1884110171
@@ -4621,10 +4621,9 @@ MonoBehaviour:
   - sausage
   - limabean
   - okra
-  maxWaterDrops: 1
-  failOnExtraWater: 1
-  maxDropsPerFoodIngredient: 2
+  maxDropsPerItem: 2
   autoSucceedWhenAllAdded: 0
+  logRecipeProgress: 1
   potSpriteRenderer: {fileID: 0}
   cleanPotSprite: {fileID: 0}
   waterPotSprite: {fileID: 4677669082093104339, guid: 436533743130b7a4d8745c5fe98f737e, type: 3}
@@ -4728,7 +4727,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!58 &2044949130
@@ -4986,7 +4985,7 @@ MonoBehaviour:
   ingredientKind: 0
   prefabToSpawn: {fileID: 0}
   multiplyCount: 3
-  destroyAfterUse: 1
+  hideAfterUse: 1
   returnToStartAfterDrop: 1
   dragSortingOrderBoost: 20
 --- !u!1660057539 &9223372036854775807

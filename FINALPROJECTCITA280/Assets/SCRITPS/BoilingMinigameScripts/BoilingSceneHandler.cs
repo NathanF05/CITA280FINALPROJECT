@@ -13,8 +13,6 @@ public class BoilingSceneHandler : MonoBehaviour
 
     public Image steamArt;
 
-    public TextMeshProUGUI winText;
-
 
     // create variables to be assigned at start
     private float cookedSliderMax;
@@ -29,7 +27,7 @@ public class BoilingSceneHandler : MonoBehaviour
     {
         cookedSliderMax = cookedSlider.maxValue;
 
-        winText.gameObject.SetActive(false);
+        //winText.gameObject.SetActive(false);
 
         steamArt.color = new Color (1, 1, 1, 0);
     }
@@ -81,18 +79,18 @@ public class BoilingSceneHandler : MonoBehaviour
 
         if (score <= cookedSliderMax * 3/4)
         {
-            winText.text = "Undercooked :(";
+            //winText.text = "Undercooked :(";
         }
         if (score >= cookedSliderMax * 3 / 4)
         {
-            winText.text = "Done! :)";
+            //winText.text = "Done! :)";
         }
         if (score >= cookedSliderMax)
         {
-            winText.text = "Overcooked :(";
+            //winText.text = "Overcooked :(";
         }
 
-        winText.gameObject.SetActive(true); 
+        //winText.gameObject.SetActive(true); 
     }
 
 
@@ -104,7 +102,7 @@ public class BoilingSceneHandler : MonoBehaviour
         burnerDialObject.GetComponent<DialController>().heatValue = 0;
 
         cookedSlider.value = 0;
-        winText.gameObject.SetActive(false);
+       //winText.gameObject.SetActive(false);
     }
 
 }
