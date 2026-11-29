@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 
@@ -20,6 +21,8 @@ public class BoilingSceneHandler : MonoBehaviour
 
     // erythang else
     bool gameStarted = false;
+
+    public BoilingMiniGameDialog DialogForGame;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created //
@@ -79,14 +82,26 @@ public class BoilingSceneHandler : MonoBehaviour
 
         if (score <= cookedSliderMax * 3/4)
         {
+            DialogForGame.PlayUnderCookedFailure(() =>
+            {
+                SceneManager.LoadScene("CombiningMinigame");
+            });
             //winText.text = "Undercooked :(";
         }
         if (score >= cookedSliderMax * 3 / 4)
         {
+            DialogForGame.PlaySuccess(() =>
+            {
+                SceneManager.LoadScene("CombiningMinigame");
+            });
             //winText.text = "Done! :)";
         }
         if (score >= cookedSliderMax)
         {
+            DialogForGame.PlayOverCookedFailure(() =>
+            {
+                SceneManager.LoadScene("CombiningMinigame");
+            });
             //winText.text = "Overcooked :(";
         }
 

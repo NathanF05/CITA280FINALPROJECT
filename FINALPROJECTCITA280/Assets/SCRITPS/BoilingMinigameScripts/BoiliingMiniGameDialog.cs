@@ -26,7 +26,8 @@ public class BoilingMiniGameDialog : MonoBehaviour
     [Header("Dialogue Sequences")]
     [SerializeField] private List<DialogueLine> introLines = new List<DialogueLine>();
     [SerializeField] private List<DialogueLine> successLines = new List<DialogueLine>();
-    [SerializeField] private List<DialogueLine> failureLines = new List<DialogueLine>();
+    [SerializeField] private List<DialogueLine> OvercookedfailureLines = new List<DialogueLine>();
+    [SerializeField] private List<DialogueLine> UndercookedfailureLines = new List<DialogueLine>();
 
     public GameObject Grandma;
     public GameObject Rashaunda;
@@ -41,7 +42,7 @@ public class BoilingMiniGameDialog : MonoBehaviour
 
     private void Awake()
     {
-        if (introLines.Count == 0 && successLines.Count == 0 && failureLines.Count == 0)
+        if (introLines.Count == 0 && successLines.Count == 0 && OvercookedfailureLines.Count == 0 && UndercookedfailureLines.Count == 0)
         {
             PopulateDefaultScript();
         }
@@ -83,7 +84,8 @@ public class BoilingMiniGameDialog : MonoBehaviour
         });
     }
     public void PlaySuccess(Action onComplete = null) => StartDialogue(successLines, onComplete);
-    public void PlayFailure(Action onComplete = null) => StartDialogue(failureLines, onComplete);
+    public void PlayOverCookedFailure(Action onComplete = null) => StartDialogue(OvercookedfailureLines, onComplete);
+    public void PlayUnderCookedFailure(Action onComplete = null) => StartDialogue(UndercookedfailureLines, onComplete);
 
     public void StartDialogue(List<DialogueLine> lines, Action onComplete = null)
     {
@@ -149,26 +151,40 @@ public class BoilingMiniGameDialog : MonoBehaviour
     {
         introLines = new List<DialogueLine>
         {
-            new DialogueLine { speaker = "Grandma", text = "Now, take your time with these vegetables, baby. We'll need our carrots, celery, and onions chopped up nice and small. That's our mirepoix remember?" },
-            new DialogueLine { speaker = "Rashaunda", text = "I remember! The French cooking combination!" },
-            new DialogueLine { speaker = "Grandma", text = "That's right! We're gonna use those to get a good base of flavor going. And don't forget our okra too! We want everything ready before we start cooking." },
-            new DialogueLine { speaker = "Rashaunda", text = "Okay, Grandma. I'll do my best!" },
-            new DialogueLine { speaker = "Grandma", text = "I know you will, sugar. Just watch those fingers! And don't forget to press space!" }
+            new DialogueLine { speaker = "Grandma", text = "Alright, dear! Since we finished chopping the vegetables, let us now boil the turkey!" },
+            new DialogueLine { speaker = "Rashaunda", text = "Why are we doing that, Grandma?" },
+            new DialogueLine { speaker = "Grandma", text = "We need to make turkey broth." },
+            new DialogueLine { speaker = "Rashaunda", text = "Can I help with that?" },
+            new DialogueLine { speaker = "Grandma", text = "Absolutely, dear! Just remember not to overcook it or undercook it." },
+            new DialogueLine { speaker = "Rashaunda", text = "Alright, Grandma" }
         };
 
         successLines = new List<DialogueLine>
         {
-            new DialogueLine { speaker = "Grandma", text = "Well, look at you! Those vegetables are looking mighty fine!" },
-            new DialogueLine { speaker = "Rashaunda", text = "I did it! Are they ready to go in the pot now?" },
-            new DialogueLine { speaker = "Grandma", text = "Sure are! A little practice goes a long way! Now, let's get cooking!" }
+            new DialogueLine { speaker = "Grandma", text = "Wonderful, dear! You did perfect!" },
+            new DialogueLine { speaker = "Rashaunda", text = "Really, Grandma!" },
+            new DialogueLine { speaker = "Grandma", text = "Yes, dear, I can see you becoming a wonderful chief in the future." },
+            new DialogueLine { speaker = "Rashaunda", text = "Thank you, Grandma." },
+            new DialogueLine { speaker = "Grandma", text = "Now let us start putting everything together." }
         };
 
-        failureLines = new List<DialogueLine>
+        OvercookedfailureLines = new List<DialogueLine>
         {
-            new DialogueLine { speaker = "Grandma", text = "Hold on there, Ladybug! Looks like a few pieces got away from you" },
-            new DialogueLine { speaker = "Rashaunda", text = "I'm sorry Grandma. I thought I had it!" },
-            new DialogueLine { speaker = "Grandma", text = "No need to apologize, baby. That's what practice is for! I'll finish cutting up the rest!" }
+            new DialogueLine { speaker = "Grandma", text = "Uh oh, dear! Seems like you over did it." },
+            new DialogueLine { speaker = "Rashaunda", text = "Oh, I am sorry, Grandma." },
+            new DialogueLine { speaker = "Grandma", text = "It is alright, dear. You can always try again next time; practice makes perfect." },
+            new DialogueLine { speaker = "Rashaunda", text = "Alright, Grandma." },
+            new DialogueLine { speaker = "Grandma", text = "Now let us move to the next step. I have some turkey broth left over that we can use for the next step." }
         };
+        UndercookedfailureLines = new List<DialogueLine>
+        {
+            new DialogueLine { speaker = "Grandma", text = "Uh oh, dear! Seems like you undercooked it." },
+            new DialogueLine { speaker = "Rashaunda", text = "Oh, I am sorry, Grandma." },
+            new DialogueLine { speaker = "Grandma", text = "It is alright, dear. You can always try again next time; practice makes perfect." },
+            new DialogueLine { speaker = "Rashaunda", text = "Alright, Grandma." },
+            new DialogueLine { speaker = "Grandma", text = "Now let us move to the next step. I have some turkey broth left over that we can use for the next step." }
+        };
+
     }
 
     void DisplayLine(DialogueLine line)

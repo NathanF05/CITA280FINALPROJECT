@@ -714,6 +714,7 @@ MonoBehaviour:
   cookedSlider: {fileID: 967121483}
   burnerDialObject: {fileID: 423234442}
   steamArt: {fileID: 1917200494}
+  DialogForGame: {fileID: 1597048186}
 --- !u!1 &1067247701
 GameObject:
   m_ObjectHideFlags: 0

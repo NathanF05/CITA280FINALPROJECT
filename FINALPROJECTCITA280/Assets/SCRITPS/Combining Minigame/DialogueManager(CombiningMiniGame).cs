@@ -17,8 +17,7 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private GameObject dialoguePanel;
     [SerializeField] private TMP_Text speakerText;
     [SerializeField] private TMP_Text bodyText;
-    [SerializeField] private Button nextButton;
-    [SerializeField] private Button skipButton;
+    [SerializeField] private TMP_Text nextButton;
 
     [Header("Controls")]
     [SerializeField] private bool allowKeyboardAdvance = true;
@@ -27,6 +26,9 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private List<DialogueLine> introLines = new List<DialogueLine>();
     [SerializeField] private List<DialogueLine> successLines = new List<DialogueLine>();
     [SerializeField] private List<DialogueLine> failureLines = new List<DialogueLine>();
+
+    public GameObject Grandma;
+    public GameObject Rashaunda;
 
     [Header("Behavior")]
     [SerializeField] private bool playIntroOnStart = true;
@@ -42,19 +44,7 @@ public class DialogueManager : MonoBehaviour
         {
             PopulateDefaultScript();
         }
-
-        if (nextButton != null)
-        {
-            nextButton.onClick.RemoveListener(DisplayNextLine);
-            nextButton.onClick.AddListener(DisplayNextLine);
-        }
-
-        if (skipButton != null)
-        {
-            skipButton.onClick.RemoveListener(SkipSequence);
-            skipButton.onClick.AddListener(SkipSequence);
-        }
-
+//
         SetDialogueControlsActive(false);
     }
 
@@ -118,8 +108,7 @@ public class DialogueManager : MonoBehaviour
         }
 
         DialogueLine line = currentQueue.Dequeue();
-        if (speakerText != null) speakerText.text = line.speaker;
-        if (bodyText != null) bodyText.text = line.text;
+        DisplayLine(line);
     }
 
     public void SkipSequence()
@@ -132,6 +121,10 @@ public class DialogueManager : MonoBehaviour
     {
         SetDialogueControlsActive(false);
         if (dialoguePanel != null) dialoguePanel.SetActive(false);
+
+        Grandma.SetActive(false);
+        Rashaunda.SetActive(false);
+
         Action callback = onSequenceComplete;
         onSequenceComplete = null;
         callback?.Invoke();
@@ -141,8 +134,7 @@ public class DialogueManager : MonoBehaviour
     {
         if (speakerText != null) speakerText.gameObject.SetActive(isActive);
         if (bodyText != null) bodyText.gameObject.SetActive(isActive);
-        if (nextButton != null) nextButton.gameObject.SetActive(isActive);
-        if (skipButton != null) skipButton.gameObject.SetActive(isActive);
+        //if (nextButton != null) nextButton.gameObject.SetActive(isActive);
     }
 
     [ContextMenu("Reset to Script Lines")]
@@ -182,5 +174,20 @@ public class DialogueManager : MonoBehaviour
             new DialogueLine { speaker = "Grandma", text = "You’re learning. Just remember to take your time and make sure everything gets mixed. We want a little bit of everything in every spoonful!" },
             new DialogueLine { speaker = "Rashaunda", text = "All right, Grandma. Let me try again!" }
         };
+    }
+    void DisplayLine(DialogueLine line)
+    {
+        if (line.speaker == "Grandma")
+        {
+            Grandma.SetActive(true);
+            Rashaunda.SetActive(false);
+        }
+        else if (line.speaker == "Rashaunda")
+        {
+            Grandma.SetActive(false);
+            Rashaunda.SetActive(true);
+        }
+        speakerText.text = line.speaker;
+        bodyText.text = line.text;
     }
 }

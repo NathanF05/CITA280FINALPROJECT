@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/SCENES/BOILING SCENES/BoilingMinigameScene.unity
     guid: 9336456bb1140814a9d0241366157723
+  - enabled: 1
+    path: Assets/SCENES/CHOPPING SCENES/CookingMiniGameScene.unity
+    guid: 41cb430dfd9acde4dbb2efb3c3febcb5
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
