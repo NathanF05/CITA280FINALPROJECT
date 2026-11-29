@@ -172,7 +172,7 @@ public class CuttingMiniGameDialog : MonoBehaviour
         {
             new DialogueLine { speaker = "Grandma", text = "Hold on there, Ladybug! Looks like a few pieces got away from you" },
             new DialogueLine { speaker = "Rashaunda", text = "I'm sorry Grandma. I thought I had it!" },
-            new DialogueLine { speaker = "Grandma", text = "No need to apologize, baby. That's what practice is for! I'll finish cutting up the rest!" }
+            new DialogueLine { speaker = "Grandma", text = "No need to apologize, baby. That's what practice is for! I'll finish cutting up the rest! Let's move onto the next step." }
         };
     }
 

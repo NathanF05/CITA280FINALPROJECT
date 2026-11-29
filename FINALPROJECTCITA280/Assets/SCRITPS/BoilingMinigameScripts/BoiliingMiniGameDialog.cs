@@ -170,7 +170,7 @@ public class BoilingMiniGameDialog : MonoBehaviour
 
         OvercookedfailureLines = new List<DialogueLine>
         {
-            new DialogueLine { speaker = "Grandma", text = "Uh oh, dear! Seems like you over did it." },
+            new DialogueLine { speaker = "Grandma", text = "Uh oh, dear! Seems like you overcooked it." },
             new DialogueLine { speaker = "Rashaunda", text = "Oh, I am sorry, Grandma." },
             new DialogueLine { speaker = "Grandma", text = "It is alright, dear. You can always try again next time; practice makes perfect." },
             new DialogueLine { speaker = "Rashaunda", text = "Alright, Grandma." },
