@@ -5,12 +5,7 @@ public class MainMenu : MonoBehaviour
 {
     public void StartGame()
     {
-        SceneManager.LoadScene("GameScene");
-    }
-
-    public void OpenControllerOptions()
-    {
-        SceneManager.LoadScene("ControllerOptions");
+        SceneManager.LoadScene("Final (Above Ground)");
     }
 
     public void OpenCredits()
