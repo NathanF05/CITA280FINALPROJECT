@@ -24,6 +24,9 @@ public class BoilingSceneHandler : MonoBehaviour
 
     public BoilingMiniGameDialog DialogForGame;
 
+    //Don't know how this works but it fixes the issue
+    private bool gameFinished = false;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created //
     void Start()
@@ -88,21 +91,27 @@ public class BoilingSceneHandler : MonoBehaviour
             });
             //winText.text = "Undercooked :(";
         }
-        if (score >= cookedSliderMax * 3 / 4)
+        if (score >= cookedSliderMax && !gameFinished)
         {
-            DialogForGame.PlaySuccess(() =>
-            {
-                SceneManager.LoadScene("CombiningMinigame");
-            });
-            //winText.text = "Done! :)";
-        }
-        if (score >= cookedSliderMax)
-        {
+
+            gameFinished = true;
+
             DialogForGame.PlayOverCookedFailure(() =>
             {
                 SceneManager.LoadScene("CombiningMinigame");
             });
             //winText.text = "Overcooked :(";
+        }
+        if (score >= cookedSliderMax * 3 / 4 && !gameFinished)
+        {
+
+            gameFinished = true;
+
+            DialogForGame.PlaySuccess(() =>
+            {
+                SceneManager.LoadScene("CombiningMinigame");
+            });
+            //winText.text = "Done! :)";
         }
 
         //winText.gameObject.SetActive(true); 

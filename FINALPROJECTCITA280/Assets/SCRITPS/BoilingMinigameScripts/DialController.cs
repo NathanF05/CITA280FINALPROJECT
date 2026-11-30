@@ -259,7 +259,7 @@ public class DialController : MonoBehaviour
             }
 
                     // Rotate the dial to its new position
-                    //transform.eulerAngles = new Vector3(0, 0, snapTo);
+                    transform.eulerAngles = new Vector3(0, 0, snapTo);
                 }
             }
         }
