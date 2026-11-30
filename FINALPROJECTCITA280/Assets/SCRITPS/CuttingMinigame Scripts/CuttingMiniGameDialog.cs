@@ -147,6 +147,8 @@ public class CuttingMiniGameDialog : MonoBehaviour
     {
         if (speakerText != null) speakerText.gameObject.SetActive(isActive);
         if (bodyText != null) bodyText.gameObject.SetActive(isActive);
+        if (bodyText != null) nextButton.gameObject.SetActive(isActive);
+
     }
 
     [ContextMenu("Reset to Script Lines")]

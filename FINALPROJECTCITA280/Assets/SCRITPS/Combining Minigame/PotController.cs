@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PotController : MonoBehaviour
 {
@@ -57,6 +58,7 @@ public class PotController : MonoBehaviour
     private DraggableIngredient[] sceneIngredients;
     private bool hasFailed = false;
     private bool hasCompleted = false;
+    public DialogueManager dialgoueForGame;
 
     public PotState CurrentState { get; private set; } = PotState.Clean;
     public bool HasWater => CurrentState == PotState.Water || CurrentState == PotState.Broth;
@@ -204,7 +206,13 @@ public class PotController : MonoBehaviour
         DialogueManager dialogue = FindFirstObjectByType<DialogueManager>();
         if (dialogue != null)
         {
-            dialogue.PlaySuccess();
+
+            dialgoueForGame.PlaySuccess(() =>
+            {
+                SceneManager.LoadScene("StirringMinigame");
+            });
+            
+            //dialogue.PlaySuccess();
         }
         else
         {

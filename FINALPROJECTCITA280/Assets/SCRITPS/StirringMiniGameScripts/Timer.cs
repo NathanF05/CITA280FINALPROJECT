@@ -6,7 +6,7 @@ using TMPro;
 public class Timer : MonoBehaviour
 {
     [Header("Timer Settings")]
-    public float startingTime = 30f;
+    public float startingTime = 999f;
 
     [Header("References")]
     public TMP_Text timerText;

@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class CircularCursor : MonoBehaviour
@@ -13,7 +14,7 @@ public class CircularCursor : MonoBehaviour
     public float sensitivity = 15f;
 
     [Header("Stirring Settings")]
-    public float rotationsRequired = 5f;
+    public float rotationsRequired = 20f;
     public float minimumRadius = 30f;
 
     private Vector2 cursorPosition;
@@ -21,6 +22,8 @@ public class CircularCursor : MonoBehaviour
     private float previousAngle;
     private float totalRotation = 0f;
     private bool isStirring = false;
+    public bool gameStarted = false;
+    public StirringMiniGameDialgo stirringDialog;
 
     void Start()
     {
@@ -36,6 +39,8 @@ public class CircularCursor : MonoBehaviour
 
     void Update()
     {
+        if (!gameStarted) return;
+
         // Get mouse movement
         float mouseX = Input.GetAxis("Mouse X") * sensitivity;
         float mouseY = Input.GetAxis("Mouse Y") * sensitivity;
@@ -91,8 +96,13 @@ public class CircularCursor : MonoBehaviour
 
         if (rotations >= rotationsRequired)
         {
-            Debug.Log("Stirring Complete!");
+            //Debug.Log("Stirring Complete!");
             enabled = false;
+            stirringDialog.PlaySuccess(() =>
+            {
+                SceneManager.LoadScene("FinishingTheSoup");
+            });
+            
         }
     }
 }
