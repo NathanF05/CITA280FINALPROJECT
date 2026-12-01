@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: d43e6162f604d5349b35ae3d7fa91c1f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -931438847494758839
+    second: Onions(Chopped)_0
+  - first:
+      213: -7921041942968528515
+    second: Onions(Chopped)_1
+  - first:
+      213: 6677508395948398672
+    second: Onions(Chopped)_2
+  - first:
+      213: 7497788340191596224
+    second: Onions(Chopped)_3
+  - first:
+      213: 8498101537865081549
+    second: Onions(Chopped)_4
+  - first:
+      213: 1891910258576357098
+    second: Onions(Chopped)_5
+  - first:
+      213: -7111364914616318670
+    second: Onions(Chopped)_6
+  - first:
+      213: 6607384762926804141
+    second: Onions(Chopped)_7
+  - first:
+      213: 1087140376346231978
+    second: Onions(Chopped)_8
+  - first:
+      213: 1341499461558411004
+    second: Onions(Chopped)_9
+  - first:
+      213: 4643601080043868171
+    second: Onions(Chopped)_10
+  - first:
+      213: -2477821669861676475
+    second: Onions(Chopped)_11
+  - first:
+      213: 2407920378440673704
+    second: Onions(Chopped)_12
+  - first:
+      213: -3167261178721437145
+    second: Onions(Chopped)_13
+  - first:
+      213: -6708333699319858466
+    second: Onions(Chopped)_14
+  - first:
+      213: 59005079391528053
+    second: Onions(Chopped)_15
+  - first:
+      213: 2849719485684468018
+    second: Onions(Chopped)_16
+  - first:
+      213: -3399785694885629722
+    second: Onions(Chopped)_17
+  - first:
+      213: -5546914508490338531
+    second: Onions(Chopped)_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Onions(Chopped)_0
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 45
+        width: 814
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e531d9d4dd213f0800000000000000
+      internalID: -931438847494758839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_1
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 339
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d711462025ec21290800000000000000
+      internalID: -7921041942968528515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_2
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 339
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0585135d1864bac50800000000000000
+      internalID: 6677508395948398672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_3
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 339
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce8f2a35ce7d0860800000000000000
+      internalID: 7497788340191596224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 188
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc226a5e2525fe570800000000000000
+      internalID: 8498101537865081549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_5
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 222
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae67c5d3b5a614a10800000000000000
+      internalID: 1891910258576357098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_6
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 203
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2354e1ca94b5f4d90800000000000000
+      internalID: -7111364914616318670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_7
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 233
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daca4983f6522bb50800000000000000
+      internalID: 6607384762926804141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_8
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 231
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa40a11996c461f00800000000000000
+      internalID: 1087140376346231978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_9
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 205
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe119817a6fd9210800000000000000
+      internalID: 1341499461558411004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_10
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 149
+        width: 29
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0092a65492617040800000000000000
+      internalID: 4643601080043868171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_11
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 130
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a212fb1520d9dd0800000000000000
+      internalID: -2477821669861676475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_12
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 166
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9616493d6aa6120800000000000000
+      internalID: 2407920378440673704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_13
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 128
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a7c632db0ab04d0800000000000000
+      internalID: -3167261178721437145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_14
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 42
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edaf141fa0637e2a0800000000000000
+      internalID: -6708333699319858466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_15
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 42
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574631d9ec0a1d000800000000000000
+      internalID: 59005079391528053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_16
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 36
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2394bb516cc3c8720800000000000000
+      internalID: 2849719485684468018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_17
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 39
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e033ef5ce881d0d0800000000000000
+      internalID: -3399785694885629722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Onions(Chopped)_18
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 42
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f09f1b4a66503b0800000000000000
+      internalID: -5546914508490338531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Onions(Chopped)_0: -931438847494758839
+      Onions(Chopped)_1: -7921041942968528515
+      Onions(Chopped)_10: 4643601080043868171
+      Onions(Chopped)_11: -2477821669861676475
+      Onions(Chopped)_12: 2407920378440673704
+      Onions(Chopped)_13: -3167261178721437145
+      Onions(Chopped)_14: -6708333699319858466
+      Onions(Chopped)_15: 59005079391528053
+      Onions(Chopped)_16: 2849719485684468018
+      Onions(Chopped)_17: -3399785694885629722
+      Onions(Chopped)_18: -5546914508490338531
+      Onions(Chopped)_2: 6677508395948398672
+      Onions(Chopped)_3: 7497788340191596224
+      Onions(Chopped)_4: 8498101537865081549
+      Onions(Chopped)_5: 1891910258576357098
+      Onions(Chopped)_6: -7111364914616318670
+      Onions(Chopped)_7: 6607384762926804141
+      Onions(Chopped)_8: 1087140376346231978
+      Onions(Chopped)_9: 1341499461558411004
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

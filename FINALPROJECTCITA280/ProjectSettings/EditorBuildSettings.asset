@@ -6,17 +6,23 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/SCENES/UI Scenes/StartScreen.unity
-    guid: ea6614735958c4b19af48af9ae5157cd
+    path: Assets/SCENES/OtherScenes/InsideTheHouse.unity
+    guid: b01636615cdd6324a9d5c654467a6c66
   - enabled: 1
-    path: Assets/SCENES/Garden Scenes/Final (Above Ground).unity
-    guid: 39430f6a42e055b4c9308738c1d96604
+    path: Assets/SCENES/CHOPPING SCENES/CookingMiniGameScene.unity
+    guid: 41cb430dfd9acde4dbb2efb3c3febcb5
   - enabled: 1
-    path: Assets/SCENES/Garden Scenes/Final (Below Ground).unity
-    guid: dc8d2a606d56709418c8572fe937232c
+    path: Assets/SCENES/BOILING SCENES/BoilingMinigameScene.unity
+    guid: 9336456bb1140814a9d0241366157723
   - enabled: 1
-    path: Assets/SCENES/UI Scenes/Credits.unity
-    guid: 2338256e648674ce9b251bd0f22a744d
+    path: Assets/SCENES/COMBINING SCENE/CombiningMinigame.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/SCENES/STIRRING SCENE/StirringMinigame.unity
+    guid: a4bc604f02727ea4aa8e37ba410102fc
+  - enabled: 1
+    path: Assets/SCENES/OtherScenes/FinishingTheSoup.unity
+    guid: c3a0ae0aacf47314eb21afdfb9d9af91
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

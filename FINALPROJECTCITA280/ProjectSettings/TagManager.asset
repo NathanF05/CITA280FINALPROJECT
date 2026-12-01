@@ -4,9 +4,7 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - dirt
-  - Canvas
-  - MusicManager
+  - Food
   layers:
   - Default
   - TransparentFX
@@ -44,11 +42,11 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: CarrotOutline
-    uniqueID: 2564032861
+  - name: FoodLayer
+    uniqueID: 1841832479
     locked: 0
-  - name: Carrot
-    uniqueID: 3550056737
+  - name: New Layer 2
+    uniqueID: 422479375
     locked: 0
   m_RenderingLayers:
   - Default
