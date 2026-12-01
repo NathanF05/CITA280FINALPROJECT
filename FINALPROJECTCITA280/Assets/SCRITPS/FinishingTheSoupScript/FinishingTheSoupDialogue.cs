@@ -108,7 +108,7 @@ public class FinishingTheSoupDialogue : MonoBehaviour
         if (currentQueue.Count == 0)
         {
             EndDialogue();
-            Debug.Log("Game Finished");
+            SceneManager.LoadScene("EndingScene");
             return;
         }
 

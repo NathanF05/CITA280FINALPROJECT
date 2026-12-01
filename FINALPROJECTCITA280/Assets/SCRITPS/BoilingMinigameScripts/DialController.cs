@@ -4,6 +4,7 @@ using System.Threading;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+//using UnityEngine.InputSystem;
 public class DialController : MonoBehaviour
 {
     private Camera myCam;
@@ -24,10 +25,11 @@ public class DialController : MonoBehaviour
 
     private bool isRunning;
 
-    private bool usingArduino; // value for selecting to use alt controller
+    private bool usingArduino = false; // value for selecting to use alt controller
 
     private int turnVal;
 
+    SerialPort stream = new SerialPort("COM3", 9600);
 
     private void Start()
     {
@@ -37,7 +39,7 @@ public class DialController : MonoBehaviour
         {
             ConnectToArduino();
         }
-        
+
 
 
         myCam = Camera.main;
@@ -47,151 +49,41 @@ public class DialController : MonoBehaviour
 
     void ConnectToArduino()
     {
-        string[] ports = SerialPort.GetPortNames();
-        foreach (string portName in ports)
+
+
+
+        stream.ReadTimeout = 500;
+        stream.Open();
+        stream.DiscardInBuffer();
+        if (stream.IsOpen)
         {
-
-            // On macOS/Linux, filter out non-USB system ports to speed up scanning
-
-            if (Application.platform == RuntimePlatform.OSXPlayer || Application.platform == RuntimePlatform.OSXEditor)
-
-            {
-
-                if (!portName.Contains("usbmodem") && !portName.Contains("usbserial")) continue;
-
-            }
-
-            else if (Application.platform == RuntimePlatform.LinuxPlayer || Application.platform == RuntimePlatform.LinuxEditor)
-            {
-
-                if (!portName.Contains("ttyACM") && !portName.Contains("ttyUSB")) continue;
-
-            }
-
-            try
-
-            {
-
-                SerialPort testPort = new SerialPort(portName, baudRate);
-
-                testPort.ReadTimeout = 100;
-
-                testPort.DtrEnable = true; // Resets most Arduinos on connect
-
-                testPort.Open();
-
-
-
-                // Wait briefly for Arduino reset/boot message or send a ping
-
-                Thread.Sleep(1500);
-
-                testPort.WriteLine("PING");
-
-
-
-                string response = testPort.ReadLine().Trim();
-
-                if (response == expectedHandshake)
-
-                {
-
-                    serialPort = testPort;
-
-                    serialPort.ReadTimeout = 50;
-
-                    StartReading();
-
-                    Debug.Log($"Connected to Arduino on {portName}");
-
-                    return;
-
-                }
-
-
-
-                testPort.Close();
-
-            }
-
-            catch (Exception)
-
-            {
-
-                // Port busy or not an Arduino; move to next port
-
-            }
+            Debug.Log("stream is working");
         }
-        Debug.LogWarning("No matching Arduino found.");
-
-    }
-
-    void StartReading()
-    {
-        isRunning = true;
-        readThread = new Thread(ReadLoop);
-        readThread.IsBackground = true;
-        readThread.Start();
-
-    }
-
-    void ReadLoop()
-
-    {
-
-        while (isRunning && serialPort != null && serialPort.IsOpen)
-
+        else
         {
-
-            try
-
-            {
-
-                string line = serialPort.ReadLine();
-
-                lock (this)
-
-                {
-
-                    latestData = line;
-
-                }
-
-            }
-
-            catch (TimeoutException) { }
-
-            catch (Exception) { break; }
-
+            Debug.Log("stream no work pAPI");
         }
 
     }
+
+
 
 
     private void Update()
     {
-        dataToProcess = "";
-        lock (this)
-        {
-            if (!string.IsNullOrEmpty(latestData))
 
+        if (stream.IsOpen)
+        {
+            try
+            {
+                dataToProcess = stream.ReadLine();
+                stream.NewLine = "\n";
+                turnVal = int.Parse(dataToProcess);
+            }
+            catch (TimeoutException)
             {
 
-                dataToProcess = latestData;
-
-                latestData = "";
-
             }
-        }
-
-        if (!string.IsNullOrEmpty(dataToProcess))
-
-        {
-
-            // Use your Arduino input here
-
-            turnVal = int.Parse(dataToProcess);
-
         }
 
         if (canTurn)
@@ -199,7 +91,10 @@ public class DialController : MonoBehaviour
             float newAngle = 0;
             if (usingArduino)
             {
-                newAngle = (turnVal * 360 / 1023);
+
+                newAngle = turnVal * 360 / 1023;
+                Debug.Log(newAngle);
+
             }
             else
             {
@@ -258,8 +153,16 @@ public class DialController : MonoBehaviour
                 }
             }
 
-                    // Rotate the dial to its new position
-                    transform.eulerAngles = new Vector3(0, 0, snapTo);
-                }
-            }
+            // Rotate the dial to its new position
+            transform.eulerAngles = new Vector3(0, 0, snapTo);
         }
+    }
+
+
+    void OnApplicationQuit()
+    {
+        stream.DiscardInBuffer();
+        stream.Close();
+    }
+}
+

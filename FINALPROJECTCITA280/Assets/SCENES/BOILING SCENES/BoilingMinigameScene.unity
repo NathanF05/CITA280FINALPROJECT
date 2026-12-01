@@ -973,6 +973,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Boiling Minigame
       objectReference: {fileID: 0}
+    - target: {fileID: 4860818309427338409, guid: 2fe9c2edcb57ba845b5f81cd17ba3442, type: 3}
+      propertyPath: m_MaxValue
+      value: 1000
+      objectReference: {fileID: 0}
     - target: {fileID: 5964662398666675926, guid: 2fe9c2edcb57ba845b5f81cd17ba3442, type: 3}
       propertyPath: m_Sprite
       value: 

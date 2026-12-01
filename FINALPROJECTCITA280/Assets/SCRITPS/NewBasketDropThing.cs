@@ -38,13 +38,13 @@ public class NewBasketDropThing : MonoBehaviour, IDropHandler
             {
                 if(SceneManager.GetActiveScene().name == "Final (Above Ground)")
                 {
-                    SceneManager.LoadScene("Final (Below Ground)");
+                    Debug.Log("Next Scene");
+                    SceneManager.LoadScene("BelowGroundDialogue");
                 }
                 else if(SceneManager.GetActiveScene().name == "Final (Below Ground)")
                 {
                     //Go to cooking scene
-                    print("Garden Minigame Done!");
-                    musicManagerObj.stopMusic();
+                    SceneManager.LoadScene("InsideTheHouse");
                 }
             }
 

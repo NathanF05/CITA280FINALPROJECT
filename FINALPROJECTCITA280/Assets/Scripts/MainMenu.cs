@@ -5,11 +5,16 @@ public class MainMenu : MonoBehaviour
 {
     public void StartGame()
     {
-        SceneManager.LoadScene("Final (Above Ground)");
+        SceneManager.LoadScene("StartScreenDialogue");
     }
 
     public void OpenCredits()
     {
         SceneManager.LoadScene("Credits");
+    }
+
+    public void BackToStartScreen()
+    {
+        SceneManager.LoadScene("StartScreen");
     }
 }
